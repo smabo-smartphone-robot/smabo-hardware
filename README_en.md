@@ -2,6 +2,16 @@
 
 *English / [日本語](./README.md)*
 
+<p align="center">
+  <img src="images/readme/assemble.gif" alt="smabo's parts snapping together" width="480"><br>
+  <b>Print the parts and snap them together like blocks. No tools needed</b>
+</p>
+
+<p align="center">
+  <img src="images/readme/robots.jpg" alt="Rebuild it as hands, a neck, a mobile robot, an arm or a navigation robot" width="880"><br>
+  <b>Rebuild it as hands, a neck, a mobile robot, an arm or a navigation robot</b>
+</p>
+
 > **smabo** is a palm-sized smartphone robot: your phone becomes its face and sensors, and it snaps together like blocks without tools.
 > This repository is the 3D-printable parts (STL / STEP) and their assembly. Build guides: [smabo-smartphone-robot.github.io/en](https://smabo-smartphone-robot.github.io/en/). Other repositories: [smabo-smartphone-robot](https://github.com/smabo-smartphone-robot).
 

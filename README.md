@@ -2,6 +2,16 @@
 
 *[English](./README_en.md) / 日本語*
 
+<p align="center">
+  <img src="images/readme/assemble.gif" alt="工具なしで組み立てられる smabo の部品" width="480"><br>
+  <b>3D プリンターで印刷して、ブロックのように組み立てる。工具は要りません</b>
+</p>
+
+<p align="center">
+  <img src="images/readme/robots.jpg" alt="組み替えると、ハンド・首振り・移動ロボット・アーム・ナビゲーションに" width="880"><br>
+  <b>組み替えると、ハンド・首振り・移動ロボット・アーム・ナビゲーションに</b>
+</p>
+
 > **smabo（スマボ）** は、手のひらサイズのスマホロボット（スマートフォンロボット）です。手持ちのスマホが顔とセンサーになり、工具なしでブロックのように組み立てられます。
 > このリポジトリは smabo の3Dモデル（STL / STEP）と組み立て手順です。使い方は [公式サイト](https://smabo-smartphone-robot.github.io/)、ほかのリポジトリは [smabo-smartphone-robot](https://github.com/smabo-smartphone-robot) を見てください。
 >
