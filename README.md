@@ -28,6 +28,7 @@
 
 # 目次 <!-- omit in toc --> 
 
+- [スクリプトで作る部品](#スクリプトで作る部品)
 - [ファイル一覧](#ファイル一覧)
   - [assembly](#assembly)
       - [smabo\_base.stl](#smabo_basestl)
@@ -45,10 +46,12 @@
       - [sg90\_5\_hand.stl](#sg90_5_handstl)
   - [base](#base)
       - [base.stl](#basestl)
+      - [base\_old.stl](#base_oldstl)
       - [bread\_board\_stopper.stl](#bread_board_stopperstl)
       - [bread\_board\_stopper\_bottom\_l.stl](#bread_board_stopper_bottom_lstl)
       - [bread\_board\_stopper\_bottom\_r.stl](#bread_board_stopper_bottom_rstl)
       - [cover\_back\_bread\_board.stl](#cover_back_bread_boardstl)
+      - [half\_wall\_plate.stl](#half_wall_platestl)
       - [in\_base\_plate\_template.stl](#in_base_plate_templatestl)
       - [in\_base\_plate\_wire\_hole.stl](#in_base_plate_wire_holestl)
       - [mini\_bread\_board\_stand.stl](#mini_bread_board_standstl)
@@ -92,12 +95,16 @@
       - [tt\_motor\_bottom.stl](#tt_motor_bottomstl)
       - [tt\_motor\_stopper1.stl](#tt_motor_stopper1stl)
       - [tt\_motor\_stopper2\_LR.stl](#tt_motor_stopper2_lrstl)
-  - [pan](#pan)
+  - [neck](#neck)
     - [mg996r](#mg996r)
-      - [pan\_adapter.stl](#pan_adapterstl)
       - [pan\_plate\_top.stl](#pan_plate_topstl)
       - [pan\_stand\_left.stl](#pan_stand_leftstl)
       - [pan\_stand\_right.stl](#pan_stand_rightstl)
+      - [tilt\_holder\_bottom.stl](#tilt_holder_bottomstl)
+      - [tilt\_holder\_side.stl](#tilt_holder_sidestl)
+      - [tilt\_holder\_top.stl](#tilt_holder_topstl)
+      - [tilt\_horn\_lid.stl](#tilt_horn_lidstl)
+      - [tilt\_post.stl](#tilt_poststl)
   - [raspi](#raspi)
       - [poll\_25mm.stl](#poll_25mmstl)
       - [raspi\_stand.stl](#raspi_standstl)
@@ -113,6 +120,12 @@
       - [cover\_back\_template.stl](#cover_back_templatestl)
       - [cover\_template.stl](#cover_templatestl)
 
+
+# スクリプトで作る部品
+
+`_old` の名前の部品を除き、すべての部品は [cad/](cad/) のPythonのスクリプトで形を作っています。
+寸法を数字で決めて、STEPとSTLをいっしょに書き出します。
+使い方は [cad/README.md](cad/README.md) にあります。
 
 # ファイル一覧
 
@@ -202,9 +215,17 @@ SG90サーボモーターを使用したアームのパーツです。
 
 #### base.stl
 
+同じ部品を4個印刷して、箱に組み合わせます。
+
 [📱 3Dビューアーで開く](stl/base/base.stl)
 
 ![base](images/base/base.jpg)
+
+#### base_old.stl
+
+[📱 3Dビューアーで開く](stl/base/base_old.stl)
+
+![base_old](images/base/base_old.jpg)
 
 #### bread_board_stopper.stl
 
@@ -229,6 +250,12 @@ SG90サーボモーターを使用したアームのパーツです。
 [📱 3Dビューアーで開く](stl/base/cover_back_bread_board.stl)
 
 ![cover_back_bread_board](images/base/cover_back_bread_board.jpg)
+
+#### half_wall_plate.stl
+
+[📱 3Dビューアーで開く](stl/base/half_wall_plate.stl)
+
+![half_wall_plate](images/base/half_wall_plate.jpg)
 
 #### in_base_plate_template.stl
 
@@ -462,7 +489,7 @@ TTモーター用のパーツです。
 
 ![tt_motor_stopper2_LR](images/mobile_robot/tt_motor/tt_motor_stopper2_LR.jpg)
 
-## pan
+## neck
 
 パンチルト機構のコンポーネント集です。
 
@@ -470,29 +497,53 @@ TTモーター用のパーツです。
 
 MG996Rサーボモーター用のパーツです。
 
-#### pan_adapter.stl
-
-[📱 3Dビューアーで開く](stl/pan/mg996r/pan_adapter.stl)
-
-![pan_adapter](images/pan/mg996r/pan_adapter.jpg)
-
 #### pan_plate_top.stl
 
-[📱 3Dビューアーで開く](stl/pan/mg996r/pan_plate_top.stl)
+[📱 3Dビューアーで開く](stl/neck/mg996r/pan_plate_top.stl)
 
-![pan_plate_top](images/pan/mg996r/pan_plate_top.jpg)
+![pan_plate_top](images/neck/mg996r/pan_plate_top.jpg)
 
 #### pan_stand_left.stl
 
-[📱 3Dビューアーで開く](stl/pan/mg996r/pan_stand_left.stl)
+[📱 3Dビューアーで開く](stl/neck/mg996r/pan_stand_left.stl)
 
-![pan_stand_left](images/pan/mg996r/pan_stand_left.jpg)
+![pan_stand_left](images/neck/mg996r/pan_stand_left.jpg)
 
 #### pan_stand_right.stl
 
-[📱 3Dビューアーで開く](stl/pan/mg996r/pan_stand_right.stl)
+[📱 3Dビューアーで開く](stl/neck/mg996r/pan_stand_right.stl)
 
-![pan_stand_right](images/pan/mg996r/pan_stand_right.jpg)
+![pan_stand_right](images/neck/mg996r/pan_stand_right.jpg)
+
+#### tilt_holder_bottom.stl
+
+[📱 3Dビューアーで開く](stl/neck/mg996r/tilt_holder_bottom.stl)
+
+![tilt_holder_bottom](images/neck/mg996r/tilt_holder_bottom.jpg)
+
+#### tilt_holder_side.stl
+
+[📱 3Dビューアーで開く](stl/neck/mg996r/tilt_holder_side.stl)
+
+![tilt_holder_side](images/neck/mg996r/tilt_holder_side.jpg)
+
+#### tilt_holder_top.stl
+
+[📱 3Dビューアーで開く](stl/neck/mg996r/tilt_holder_top.stl)
+
+![tilt_holder_top](images/neck/mg996r/tilt_holder_top.jpg)
+
+#### tilt_horn_lid.stl
+
+[📱 3Dビューアーで開く](stl/neck/mg996r/tilt_horn_lid.stl)
+
+![tilt_horn_lid](images/neck/mg996r/tilt_horn_lid.jpg)
+
+#### tilt_post.stl
+
+[📱 3Dビューアーで開く](stl/neck/mg996r/tilt_post.stl)
+
+![tilt_post](images/neck/mg996r/tilt_post.jpg)
 
 ## raspi
 
